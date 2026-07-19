@@ -1,8 +1,12 @@
 # TravelVista Enterprise — Tour & Travel Platform
 
 A production-oriented full-stack tour and travel web application with customer booking workflows, role-based administration, analytics, reviews, inquiries, Docker support, and a local SQLite development profile.
+![image](image.png)
+![image](image1.png)
+![image](image2.png)
 
 ## Stack
+
 - Frontend: React + TypeScript + Vite + React Router + Axios
 - Backend: FastAPI + SQLAlchemy 2 + Pydantic v2 + JWT/RBAC
 - Local database: SQLite
@@ -10,6 +14,7 @@ A production-oriented full-stack tour and travel web application with customer b
 - Testing: Pytest + FastAPI TestClient
 
 ## Included modules
+
 - Customer registration, login, profile and JWT authentication
 - Tour catalogue with search, filters, sorting and pagination
 - Detailed itineraries, inclusions, exclusions, availability and pricing
@@ -41,6 +46,7 @@ chmod +x scripts/setup-local.sh
 ## Run locally
 
 ### Backend
+
 ```bash
 cd backend
 python -m venv .venv
@@ -60,6 +66,7 @@ uvicorn app.main:app --reload --port 8000
 API docs: `http://localhost:8000/docs`
 
 ### Frontend
+
 ```bash
 cd frontend
 npm install
@@ -72,10 +79,12 @@ npm run dev
 Frontend: `http://localhost:5173`
 
 ## Demo accounts
+
 - Admin: `admin@travelvista.com` / `Admin@123`
 - Customer: `traveler@example.com` / `Traveler@123`
 
 ## Docker
+
 ```bash
 copy .env.docker.example .env
 docker compose up --build
@@ -86,4 +95,5 @@ docker compose up --build
 - PostgreSQL: `localhost:5432`
 
 ## Before production
+
 Replace all demo secrets and credentials. Integrate a real payment provider with server-side signature verification and webhooks. Add secure refresh-token handling, email/SMS, object storage, CDN, rate limiting, monitoring, backups, CI/CD, Alembic migrations, tax/refund policies, and exact production CORS origins.

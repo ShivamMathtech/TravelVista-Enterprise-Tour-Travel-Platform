@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Meghalaya Discovery</title>
+  <desc id="desc">Living bridges, cloud forests and waterfalls</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity=".35"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071629" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <circle cx="955" cy="145" r="90" fill="url(#sun)" opacity=".9"/>
+  <g opacity=".18" fill="#fff">
+    <circle cx="90" cy="110" r="4"/><circle cx="176" cy="82" r="6"/><circle cx="266" cy="146" r="3"/>
+    <circle cx="1080" cy="260" r="5"/><circle cx="1025" cy="92" r="3"/>
+  </g>
+  
+  <path d="M0 405 Q220 290 430 395 T850 390 T1200 360 V720 H0Z" fill="#166534"/>
+  <path d="M0 500 Q300 420 610 520 T1200 485 V720 H0Z" fill="#14532d"/>
+  <path d="M900 330 Q930 430 900 575" stroke="#e0f2fe" stroke-width="48" fill="none" opacity=".9"/>
+  <path d="M80 555 Q320 370 595 555" stroke="#78350f" stroke-width="36" fill="none" stroke-linecap="round"/>
+  <path d="M92 535 Q320 390 585 535" stroke="#22c55e" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <g fill="#15803d" opacity=".85"><circle cx="150" cy="280" r="100"/><circle cx="350" cy="250" r="115"/><circle cx="575" cy="300" r="105"/><circle cx="1080" cy="250" r="120"/></g>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="470" width="650" height="170" rx="34" fill="#071629" opacity=".76"/>
+  </g>
+  <text x="110" y="535" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="800">Meghalaya Discovery</text>
+  <text x="112" y="585" fill="#dbeafe" font-family="Inter,Arial,sans-serif" font-size="24">Living bridges, cloud forests and waterfalls</text>
+  <rect x="110" y="606" width="150" height="7" rx="3.5" fill="#fef08a"/>
+</svg>

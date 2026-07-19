@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Goa Coastal Break</title>
+  <desc id="desc">Sunset beaches, heritage lanes and sea breeze</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity=".35"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071629" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <circle cx="955" cy="145" r="90" fill="url(#sun)" opacity=".9"/>
+  <g opacity=".18" fill="#fff">
+    <circle cx="90" cy="110" r="4"/><circle cx="176" cy="82" r="6"/><circle cx="266" cy="146" r="3"/>
+    <circle cx="1080" cy="260" r="5"/><circle cx="1025" cy="92" r="3"/>
+  </g>
+  
+  <rect y="465" width="1200" height="255" fill="#0369a1"/>
+  <path d="M0 510 Q230 470 460 515 T920 510 T1200 515" stroke="#e0f2fe" stroke-width="14" fill="none" opacity=".85"/>
+  <path d="M0 600 Q250 555 520 600 T1050 590 T1200 600 V720 H0Z" fill="#f59e0b"/>
+  <g stroke="#78350f" stroke-width="18" stroke-linecap="round"><path d="M220 580 Q210 350 310 225"/></g>
+  <g fill="#166534">
+    <path d="M305 230 q-135-65-150 15 q95 25 150-15Z"/><path d="M305 230 q15-105 112-88 q-30 90-112 88Z"/><path d="M305 230 q100-75 160 5 q-90 55-160-5Z"/>
+  </g>
+  <g transform="translate(760,360)">
+    <path d="M0 120 L230 120 L195 170 L35 170Z" fill="#7c2d12"/>
+    <path d="M25 118 L105 30 L190 118Z" fill="#f8fafc"/>
+    <rect x="102" y="76" width="34" height="44" fill="#0f172a"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="470" width="650" height="170" rx="34" fill="#071629" opacity=".76"/>
+  </g>
+  <text x="110" y="535" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="800">Goa Coastal Break</text>
+  <text x="112" y="585" fill="#dbeafe" font-family="Inter,Arial,sans-serif" font-size="24">Sunset beaches, heritage lanes and sea breeze</text>
+  <rect x="110" y="606" width="150" height="7" rx="3.5" fill="#fde68a"/>
+</svg>

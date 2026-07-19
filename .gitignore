@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+backend/travelvista.db
+backend/test.db
+frontend/node_modules/
+frontend/dist/
+.env
+*.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.db
